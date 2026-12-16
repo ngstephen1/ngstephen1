@@ -8,7 +8,11 @@
 
 📌 About Me
 - 🎸 I’m a Virginia Tech senior, TEDx speaker, and aspiring AI musician. I love playing guitar and exploring how AI can listen, respond, and jam with musicians in real time.
-- 💻 I also build Noteshell and Chuchube.
+  
+- 💻 I also build Noteshell.io, Lodiscover.com and linkedin.com/company/chuchube.
+
+---
+
 📊 GitHub Stats & Activity
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=ngstephen1&theme=github-dark&mode=dark" alt="ngstephen1's GitHub Stats" width="49%" />

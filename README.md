@@ -4,7 +4,9 @@
   <a href="https://dribbble.com/shots/14165404-Dj">
     <img src="./music-studio.gif" width="180" alt="Animated illustration of a musician at a keyboard in a home studio">
   </a>
-</p><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />📌 About Me
+</p>
+
+📌 About Me
 - 🎸 I’m a Virginia Tech senior, TEDx speaker, and aspiring AI musician. I love playing guitar and exploring how AI can listen, respond, and jam with musicians in real time.
 - 💻 I also build Noteshell and Chuchube.
 📊 GitHub Stats & Activity

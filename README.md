@@ -1,6 +1,9 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Stephen Nguyen</h1><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />📌 About Me
 - 🎸 I’m a Virginia Tech senior, TEDx speaker, and aspiring AI musician. I love playing guitar and exploring how AI can listen, respond, and jam with musicians in real time.
-- 💻 I also build Noteshell and Chuchube.
+- 💻 I also build Noteshell.io, Lodiscover.com, and linkedin.com/company/chuchube
+
+---
+
 📊 GitHub Stats & Activity
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=ngstephen1&theme=github-dark&mode=dark" alt="ngstephen1's GitHub Stats" width="49%" />
